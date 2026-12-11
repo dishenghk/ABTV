@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode & SwiftPM (Xcode project is generated via project.yml + xcodegen)
+ABTV.xcodeproj/
+DerivedData/
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Local secrets & signing overrides (NEVER commit)
+Config/Secrets.xcconfig
+*.local.xcconfig
+
+# Local private analysis, reference dumps, and demo recordings (NEVER commit)
+reference/
+artifacts/
+docs/
+re/
+*.log
